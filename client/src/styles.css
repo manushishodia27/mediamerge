@@ -1,0 +1,17 @@
+body { margin: 0; font-family: Segoe UI, Arial, sans-serif; background: #f5f6fa; color: #1c2030; }
+nav { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding: 14px 24px; background: #16213e; color: #fff; }
+main { max-width: 1050px; margin: 0 auto; padding: 16px; }
+.login { max-width: 340px; margin-top: 60px; }
+.login input, .login button { display: block; width: 100%; box-sizing: border-box; margin-bottom: 10px; }
+table { width: 100%; border-collapse: collapse; background: #fff; margin-bottom: 20px; }
+caption { text-align: left; font-weight: 600; padding: 8px 0; }
+th, td { text-align: left; padding: 10px; border-bottom: 1px solid #e3e5ee; }
+input, button { font: inherit; padding: 7px 10px; border: 1px solid #c6c9d8; border-radius: 6px; }
+button { background: #0f62fe; border-color: #0f62fe; color: #fff; cursor: pointer; }
+form { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.login form { display: block; }
+.ok { color: #0a7d33; font-weight: 600; }
+.error { color: #b3261e; font-weight: 600; }
+.player { background: #000; color: #fff; padding: 12px; border-radius: 8px; }
+.player header { display: flex; justify-content: space-between; margin-bottom: 8px; }
+.player video { width: 100%; max-height: 420px; }
